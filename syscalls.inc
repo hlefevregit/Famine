@@ -29,7 +29,7 @@
 %define O_WRONLY        1
 %define O_RDWR          2
 %define O_APPEND        1024
-%define O_DIRECTORY     0200000
+%define O_DIRECTORY     0x10000
 %define DIRBUF_SIZE     4096
 
 
