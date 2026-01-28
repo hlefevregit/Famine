@@ -37,6 +37,13 @@
 %define SEEK_CUR        1
 %define SEEK_END        2
 
+; ELF Program Header constants
+%define PT_LOAD         1
+%define PF_X            1
+%define PF_W            2
+%define PF_R            4
+%define PHDR_SIZE       56      ; Taille d'un Elf64_Phdr
+
 %macro SYSCALL 0
     syscall
 %endmacro
